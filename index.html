@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>제로팔콘 · ZERO FALCON</title>
+  <meta name="description" content="한 시대에서 멈춘 이야기의 시곗바늘이 다시 돌아간다. 암흑 정무관이자 기록되지 않았던 이야기꾼, 제로팔콘의 RP 세계관 소개.">
+  <meta property="og:title" content="제로팔콘 · ZERO FALCON">
+  <meta property="og:description" content="한 시대에서 멈춘 이야기의 시곗바늘이 다시 돌아간다.">
+  <meta property="og:image" content="assets/char-main.jpg">
+  <meta name="theme-color" content="#060509">
+  <link rel="icon" href="assets/logo-zf.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;600;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-eye="off">
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <header class="nav" id="nav">
+    <a class="nav__brand" href="#top"><img src="assets/logo-zf.png" alt=""><span>ZERO FALCON</span></a>
+    <button class="nav__toggle" id="navToggle" aria-label="메뉴 열기" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav__links" id="navLinks">
+      <a href="#intro">소개</a>
+      <a href="#design">디자인</a>
+      <a href="#profile">프로필</a>
+      <a href="#concept">컨셉</a>
+      <a href="#eyes">개안</a>
+      <a href="#power">권능</a>
+      <a href="#world">세계관</a>
+      <a href="#archive">삭제된 사건</a>
+      <a href="#chronicle">연대기</a>
+      <a href="#quotes">대사</a>
+      <a href="#epilogue">에필로그</a>
+    </nav>
+  </header>
+
+  <main id="app"><!-- app.js가 content.js의 내용을 렌더링합니다 --></main>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal__backdrop" data-close></div>
+    <article class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal__close" data-close aria-label="닫기">✕</button>
+      <div id="modalBody"></div>
+    </article>
+  </div>
+
+  <script src="js/content.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
